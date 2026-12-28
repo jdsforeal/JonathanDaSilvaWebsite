@@ -411,7 +411,7 @@ function renderProjectCategoryNavigation() {
     if (!categoryMeta) return;
 
     if (projectBackLink) {
-        projectBackLink.href = getProjectAssetPath("portfolio.html") + "#" + currentProject.category;
+        projectBackLink.href = getProjectAssetPath(categoryMeta.page);
         projectBackLink.textContent = `← Back to ${categoryMeta.label}`;
     }
 

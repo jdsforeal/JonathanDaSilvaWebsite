@@ -2831,32 +2831,6 @@ html {
 
 /* === JDS FULLSCREEN SVG ICON END === */
 
-/* JDS 2027 PORTFOLIO FILTER START */
-/* Navigation du Portfolio uniquement — aucune modification des vignettes. */
-.portfolio-page .portfolio-section[hidden] {
-    display: none !important;
-}
-
-.portfolio-page[data-portfolio-filter]:not([data-portfolio-filter="all"]) .portfolio-section {
-    padding-top: 0;
-}
-
-.portfolio-page .portfolio-category-link:focus-visible {
-    outline: 1px solid #fff;
-    outline-offset: 4px;
-}
-
-@media (max-width: 768px) {
-    .portfolio-page .portfolio-categories {
-        gap: clamp(10px, 3.6vw, 22px);
-    }
-
-    .portfolio-page .portfolio-category-link {
-        font-size: clamp(10px, 2.8vw, 12px);
-        letter-spacing: 0.09em;
-    }
-}
-/* JDS 2027 PORTFOLIO FILTER END */
 
 /* JDS 2027 PROJECT CREDITS START */
 /* Mise en page éditoriale ; identité et galerie inchangées. */
@@ -2945,3 +2919,51 @@ html {
     }
 }
 /* JDS 2027 PROJECT CREDITS END */
+
+
+/* JDS 2027 IDENTITY D START */
+/* Essai D — identité du header uniquement. Polices locales SIL OFL. */
+@font-face {
+    font-family: "JDS Barlow Condensed";
+    src: url("fonts/jds-identity-2027/BarlowCondensed-Bold.woff") format("woff");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+@font-face {
+    font-family: "JDS Inter";
+    src: url("fonts/jds-identity-2027/Inter-Regular.woff") format("woff");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+.site-header .identity .name {
+    font-family: "JDS Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    line-height: 1;
+    white-space: nowrap;
+}
+.site-header .identity .role {
+    font-family: "JDS Inter", Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.19em;
+    margin-top: 1px;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+    .site-header .identity .name { font-size: 30px; }
+    .site-header .identity .role { font-size: 9px; }
+}
+@media (max-width: 768px) {
+    .site-header .identity .name { font-size: 25px; letter-spacing: 0.15px; }
+    .site-header .identity .role { font-size: 8px; letter-spacing: 0.17em; }
+}
+@media (max-width: 350px) {
+    .site-header .identity .name { font-size: 22px; }
+    .site-header .identity .role { font-size: 7px; }
+}
+/* JDS 2027 IDENTITY D END */
