@@ -538,204 +538,61 @@ function installLinkPrefetch() {
 installLinkPrefetch();
 
 
-/* =========================
-   PORTFOLIO - NAVIGATION ACTIVE
-   SCROLL + SOURIS
-   ========================= */
+// === JDS 2027 PORTFOLIO FILTER START ===
+(() => {
+    const nav = document.querySelector(".portfolio-categories");
+    const sections = [...document.querySelectorAll(".portfolio-section[id]")];
+    if (!nav || !sections.length) return;
 
-const portfolioSections =
-    document.querySelectorAll(
-        ".portfolio-section"
-    );
+    const links = [...nav.querySelectorAll(".portfolio-category-link")];
+    const valid = new Set(["all", ...sections.map(section => section.id)]);
 
-const portfolioCategoryLinks =
-    document.querySelectorAll(
-        ".portfolio-category-link"
-    );
-
-
-/* =========================
-   ÉTAT DU PORTFOLIO
-   ========================= */
-
-let scrollActiveSection = null;
-let hoveredSection = null;
-
-
-/* =========================
-   AFFICHER LA CATÉGORIE ACTIVE
-   ========================= */
-
-function setActivePortfolioCategory(
-    sectionId
-) {
-
-    portfolioCategoryLinks.forEach(
-        (link) => {
-
-            const target =
-                link.getAttribute(
-                    "href"
-                );
-
-            const isActive =
-                target ===
-                `#${sectionId}`;
-
-            link.classList.toggle(
-                "is-active",
-                isActive
-            );
-
-        }
-    );
-
-}
-
-
-/* =========================
-   CATÉGORIE ACTIVE AU SCROLL
-   ========================= */
-
-function updateActivePortfolioCategory() {
-
-    if (
-        portfolioSections.length === 0 ||
-        portfolioCategoryLinks.length === 0
-    ) {
-        return;
+    function categoryFromHash() {
+        const value = window.location.hash.slice(1);
+        return valid.has(value) ? value : "all";
     }
 
-    const pageBottom =
-        window.scrollY +
-        window.innerHeight;
+    function showCategory(category, scrollToTop = false) {
+        const selected = valid.has(category) ? category : "all";
+        document.body.dataset.portfolioFilter = selected;
 
-    const documentHeight =
-        document
-            .documentElement
-            .scrollHeight;
+        sections.forEach(section => {
+            section.hidden = selected !== "all" && section.id !== selected;
+        });
 
-    /*
-        Si on arrive tout en bas
-        de la page, la dernière
-        catégorie devient active.
-    */
+        links.forEach(link => {
+            const active = link.getAttribute("href") === "#" + selected;
+            link.classList.toggle("is-active", active);
+            if (active) link.setAttribute("aria-current", "location");
+            else link.removeAttribute("aria-current");
+        });
 
-    if (
-        pageBottom >=
-        documentHeight - 2
-    ) {
+        if (scrollToTop) window.scrollTo({ top: 0, behavior: "instant" });
+    }
 
-        scrollActiveSection =
-            portfolioSections[
-                portfolioSections.length - 1
-            ].id;
+    links.forEach(link => {
+        link.addEventListener("click", event => {
+            const target = link.getAttribute("href").slice(1);
+            if (!valid.has(target) || event.button !== 0 ||
+                event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
 
-    } else {
+            event.preventDefault();
 
-        const readingPoint =
-            window.scrollY +
-            window.innerHeight * 0.35;
-
-        scrollActiveSection =
-            portfolioSections[0].id;
-
-        portfolioSections.forEach(
-            (section) => {
-
-                if (
-                    section.offsetTop <=
-                    readingPoint
-                ) {
-
-                    scrollActiveSection =
-                        section.id;
-
-                }
-
+            const previous = categoryFromHash();
+            if (previous !== target) {
+                try { window.history.pushState(null, "", "#" + target); }
+                catch { window.location.hash = target; }
             }
-        );
 
-    }
+            showCategory(target, true);
+        });
+    });
 
-    /*
-        La souris a priorité
-        sur le scroll.
-    */
+    window.addEventListener("popstate", () => showCategory(categoryFromHash(), true));
+    window.addEventListener("hashchange", () => showCategory(categoryFromHash(), true));
 
-    if (hoveredSection === null) {
-
-        setActivePortfolioCategory(
-            scrollActiveSection
-        );
-
-    }
-
-}
-
-
-/* =========================
-   SOURIS SUR UNE CATÉGORIE
-   ========================= */
-
-const canHoverPortfolio =
-    window.matchMedia(
-        "(hover: hover) and (pointer: fine)"
-    ).matches;
-
-if (canHoverPortfolio) {
-
-    portfolioSections.forEach(
-        (section) => {
-
-            section.addEventListener(
-                "mouseenter",
-                () => {
-
-                    hoveredSection =
-                        section.id;
-
-                    setActivePortfolioCategory(
-                        hoveredSection
-                    );
-
-                }
-            );
-
-            section.addEventListener(
-                "mouseleave",
-                () => {
-
-                    hoveredSection = null;
-
-                    setActivePortfolioCategory(
-                        scrollActiveSection
-                    );
-
-                }
-            );
-
-        }
-    );
-
-}
-
-
-/* =========================
-   ÉCOUTE DU SCROLL
-   ========================= */
-
-window.addEventListener(
-    "scroll",
-    updateActivePortfolioCategory,
-    {
-        passive: true
-    }
-);
-
-
-/* =========================
-   ÉTAT INITIAL
-   ========================= */
-
-updateActivePortfolioCategory();
+    const initial = categoryFromHash();
+    showCategory(initial);
+    if (initial !== "all") requestAnimationFrame(() => window.scrollTo({ top: 0, behavior: "instant" }));
+})();
+// === JDS 2027 PORTFOLIO FILTER END ===

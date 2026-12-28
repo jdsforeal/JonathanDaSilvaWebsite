@@ -411,7 +411,7 @@ function renderProjectCategoryNavigation() {
     if (!categoryMeta) return;
 
     if (projectBackLink) {
-        projectBackLink.href = getProjectAssetPath(categoryMeta.page);
+        projectBackLink.href = getProjectAssetPath("portfolio.html") + "#" + currentProject.category;
         projectBackLink.textContent = `← Back to ${categoryMeta.label}`;
     }
 
@@ -1062,9 +1062,23 @@ function renderProjectDetails() {
         const detailsGrid = document.createElement("div");
         detailsGrid.className = "project-details-grid";
 
-        details.forEach((item) => {
-            detailsGrid.appendChild(createDetailItem(item));
+        // JDS 2027 PROJECT CREDITS START
+        const technicalLabels = new Set([
+            "camera", "lenses", "lens", "film stock", "stock", "lighting", "resolution"
+        ]);
+
+        const groups = [
+            details.filter(item => !technicalLabels.has(item.label.trim().toLowerCase())),
+            details.filter(item => technicalLabels.has(item.label.trim().toLowerCase()))
+        ];
+
+        groups.filter(group => group.length).forEach(group => {
+            const column = document.createElement("div");
+            column.className = "project-details-column";
+            group.forEach(item => column.appendChild(createDetailItem(item)));
+            detailsGrid.appendChild(column);
         });
+        // JDS 2027 PROJECT CREDITS END
 
         projectDetailsContent.appendChild(detailsGrid);
     }

@@ -133,7 +133,7 @@
 
             <!-- PORTFOLIO -->
 
-            <div class="nav-item has-dropdown">
+            <div class="nav-item">
 
                 <a
                     href="portfolio.html"
@@ -141,31 +141,6 @@
                 >
                     Portfolio
                 </a>
-
-                <div class="nav-dropdown">
-
-                    <a
-                        href="films.html"
-                        class="dropdown-link"
-                    >
-                        Films
-                    </a>
-
-                    <a
-                        href="music-videos.html"
-                        class="dropdown-link"
-                    >
-                        Music Videos
-                    </a>
-
-                    <a
-                        href="commercials.html"
-                        class="dropdown-link"
-                    >
-                        Commercials
-                    </a>
-
-                </div>
 
             </div>
 
@@ -337,69 +312,12 @@
 
             <!-- PORTFOLIO -->
 
-            <div class="mobile-nav-group">
-
-                <div class="mobile-nav-row">
-
-                    <a
-                        href="portfolio.html"
-                        class="mobile-menu-link"
-                    >
-                        Portfolio
-                    </a>
-
-                    <button
-                        class="mobile-submenu-toggle"
-                        type="button"
-                        aria-label="Open Portfolio submenu"
-                        aria-expanded="false"
-                        aria-controls="mobile-portfolio-submenu"
-                    >
-
-                        <span
-                            class="mobile-submenu-icon"
-                            aria-hidden="true"
-                        >
-                            +
-                        </span>
-
-                    </button>
-
-                </div>
-
-                <div
-                    class="mobile-submenu"
-                    id="mobile-portfolio-submenu"
-                >
-
-                    <div class="mobile-submenu-inner">
-
-                        <a
-                            href="films.html"
-                            class="mobile-submenu-link"
-                        >
-                            Films
-                        </a>
-
-                        <a
-                            href="music-videos.html"
-                            class="mobile-submenu-link"
-                        >
-                            Music Videos
-                        </a>
-
-                        <a
-                            href="commercials.html"
-                            class="mobile-submenu-link"
-                        >
-                            Commercials
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
+            <a
+                href="portfolio.html"
+                class="mobile-menu-link"
+            >
+                Portfolio
+            </a>
 
             <!-- SHOWREEL -->
 
@@ -491,10 +409,52 @@
 
             </div>
 
-            <h1 class="credits-title">
-                Full<br>
-                Credits
-            </h1>
+            <div class="credits-intro-heading">
+                <h1 class="credits-title">Full Credits</h1>
+
+                <nav
+                    class="credits-filters"
+                    aria-label="Credits filters"
+                >
+
+                    <button
+                        class="credits-filter is-active"
+                        type="button"
+                        data-credit-filter="all"
+                        aria-pressed="true"
+                    >
+                        All
+                    </button>
+
+                    <button
+                        class="credits-filter"
+                        type="button"
+                        data-credit-filter="films"
+                        aria-pressed="false"
+                    >
+                        Films
+                    </button>
+
+                    <button
+                        class="credits-filter"
+                        type="button"
+                        data-credit-filter="music-videos"
+                        aria-pressed="false"
+                    >
+                        Music Videos
+                    </button>
+
+                    <button
+                        class="credits-filter"
+                        type="button"
+                        data-credit-filter="commercials"
+                        aria-pressed="false"
+                    >
+                        Commercials
+                    </button>
+
+                </nav>
+            </div>
 
             <div class="credits-intro-bottom">
 
@@ -512,50 +472,7 @@
 
         </header>
 
-        <!-- FILTRES -->
-
-        <nav
-            class="credits-filters"
-            aria-label="Credits filters"
-        >
-
-            <button
-                class="credits-filter is-active"
-                type="button"
-                data-credit-filter="all"
-                aria-pressed="true"
-            >
-                All
-            </button>
-
-            <button
-                class="credits-filter"
-                type="button"
-                data-credit-filter="films"
-                aria-pressed="false"
-            >
-                Films
-            </button>
-
-            <button
-                class="credits-filter"
-                type="button"
-                data-credit-filter="music-videos"
-                aria-pressed="false"
-            >
-                Music Videos
-            </button>
-
-            <button
-                class="credits-filter"
-                type="button"
-                data-credit-filter="commercials"
-                aria-pressed="false"
-            >
-                Commercials
-            </button>
-
-        </nav>
+        
 
         <!-- TABLEAU / LISTE -->
 

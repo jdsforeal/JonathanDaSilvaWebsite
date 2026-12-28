@@ -127,7 +127,7 @@
 
             <!-- PORTFOLIO -->
 
-            <div class="nav-item has-dropdown">
+            <div class="nav-item">
 
                 <a
                     href="portfolio.html"
@@ -135,31 +135,6 @@
                 >
                     Portfolio
                 </a>
-
-                <div class="nav-dropdown">
-
-                    <a
-                        href="films.html"
-                        class="dropdown-link"
-                    >
-                        Films
-                    </a>
-
-                    <a
-                        href="music-videos.html"
-                        class="dropdown-link"
-                    >
-                        Music Videos
-                    </a>
-
-                    <a
-                        href="commercials.html"
-                        class="dropdown-link"
-                    >
-                        Commercials
-                    </a>
-
-                </div>
 
             </div>
 
@@ -330,69 +305,12 @@
 
             <!-- PORTFOLIO -->
 
-            <div class="mobile-nav-group">
-
-                <div class="mobile-nav-row">
-
-                    <a
-                        href="portfolio.html"
-                        class="mobile-menu-link"
-                    >
-                        Portfolio
-                    </a>
-
-                    <button
-                        class="mobile-submenu-toggle"
-                        type="button"
-                        aria-label="Open Portfolio submenu"
-                        aria-expanded="false"
-                        aria-controls="mobile-portfolio-submenu"
-                    >
-
-                        <span
-                            class="mobile-submenu-icon"
-                            aria-hidden="true"
-                        >
-                            +
-                        </span>
-
-                    </button>
-
-                </div>
-
-                <div
-                    class="mobile-submenu"
-                    id="mobile-portfolio-submenu"
-                >
-
-                    <div class="mobile-submenu-inner">
-
-                        <a
-                            href="films.html"
-                            class="mobile-submenu-link"
-                        >
-                            Films
-                        </a>
-
-                        <a
-                            href="music-videos.html"
-                            class="mobile-submenu-link"
-                        >
-                            Music Videos
-                        </a>
-
-                        <a
-                            href="commercials.html"
-                            class="mobile-submenu-link"
-                        >
-                            Commercials
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
+            <a
+                href="portfolio.html"
+                class="mobile-menu-link"
+            >
+                Portfolio
+            </a>
 
             <!-- SHOWREEL -->
 
@@ -467,7 +385,7 @@
          CONTENU PORTFOLIO
          ========================= -->
 
-    <main class="portfolio-content">
+    <main class="portfolio-content" id="all">
 
         <!-- NAVIGATION DES CATÉGORIES -->
 
@@ -476,9 +394,11 @@
             aria-label="Portfolio categories"
         >
 
+            <a href="#all" class="portfolio-category-link is-active" aria-current="location">All</a>
+
             <a
                 href="#films"
-                class="portfolio-category-link is-active"
+                class="portfolio-category-link"
             >
                 Films
             </a>

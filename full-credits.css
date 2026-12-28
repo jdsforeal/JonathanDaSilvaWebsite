@@ -559,3 +559,200 @@ and
         overflow-wrap: normal;
     }
 }
+
+/* JDS 2027 FULL CREDITS START */
+/* Hiérarchie plus compacte, filtres accessibles, contenu existant préservé. */
+.credits-page .credits-kicker {
+    margin-bottom: 28px;
+}
+
+.credits-page .credits-intro-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px 30px;
+}
+
+.credits-page .credits-title {
+    max-width: 100%;
+    font-size: clamp(43px, 5vw, 78px);
+    font-weight: 700;
+    line-height: 1.04;
+    letter-spacing: -0.055em;
+    text-transform: none;
+    overflow-wrap: normal;
+}
+
+.credits-page .credits-filters {
+    width: auto;
+    max-width: 100%;
+    margin: 0;
+    padding: 2px 0;
+    border: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+}
+
+.credits-page .credits-filter {
+    border-bottom: 1px solid transparent;
+    padding: 2px 0 5px;
+    font-size: 11px;
+    letter-spacing: 0.10em;
+    color: rgba(255,255,255,0.63);
+}
+
+.credits-page .credits-filter.is-active {
+    border-bottom-color: #fff;
+    color: #fff;
+}
+
+.credits-page .credits-filter:focus-visible {
+    outline: 1px solid #fff;
+    outline-offset: 4px;
+}
+
+.credits-page .credits-intro-bottom {
+    margin-top: 20px;
+    align-items: baseline;
+    gap: 10px 24px;
+}
+
+.credits-page .credits-description {
+    font-size: clamp(14px, 1.1vw, 17px);
+    line-height: 1.45;
+}
+
+.credits-page .credits-count {
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+.credits-page .credits-list {
+    margin-top: 38px;
+}
+
+.credits-page .credits-table-head,
+.credits-page .credit-row {
+    grid-template-columns: 72px minmax(0,1.3fr) minmax(0,1.55fr) minmax(0,0.52fr);
+    gap: 8px 24px;
+    align-items: baseline;
+}
+
+.credits-page .credits-table-head {
+    border-top: 1px solid rgba(255,255,255,0.16);
+    padding: 12px 0;
+    color: rgba(255,255,255,0.60);
+    font-size: 10px;
+    letter-spacing: 0.10em;
+}
+
+.credits-page .credits-table-head > :last-child,
+.credits-page .credit-category {
+    text-align: right;
+}
+
+.credits-page .credit-row {
+    padding: 15px 0;
+}
+
+.credits-page .credit-row > * {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.credits-page .credit-title {
+    font-size: clamp(16px,1.35vw,22px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+}
+
+.credits-page .credit-context {
+    color: rgba(255,255,255,0.70);
+    font-size: 13px;
+    line-height: 1.4;
+    letter-spacing: 0;
+    text-transform: none;
+}
+
+.credits-page .credit-year {
+    color: rgba(255,255,255,0.65);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.03em;
+}
+
+.credits-page .credit-category {
+    color: rgba(255,255,255,0.65);
+    font-size: 10px;
+    letter-spacing: 0.08em;
+    line-height: 1.4;
+}
+
+.credits-page .credit-row[hidden] {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .credits-page .credits-kicker {
+        margin-bottom: 22px;
+    }
+
+    .credits-page .credits-intro-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .credits-page .credits-title {
+        font-size: clamp(38px, 10.5vw, 56px);
+    }
+
+    .credits-page .credits-filters {
+        gap: 8px 16px;
+    }
+
+    .credits-page .credits-filter {
+        font-size: 10px;
+    }
+
+    .credits-page .credits-intro-bottom {
+        margin-top: 16px;
+    }
+
+    .credits-page .credits-count {
+        margin-top: 8px;
+    }
+
+    .credits-page .credits-list {
+        margin-top: 24px;
+    }
+
+    .credits-page .credit-row {
+        grid-template-columns: 44px minmax(0,1fr);
+        gap: 4px 12px;
+        padding: 13px 0;
+    }
+
+    .credits-page .credit-year {
+        grid-column: 1;
+        grid-row: 1 / span 3;
+    }
+
+    .credits-page .credit-title,
+    .credits-page .credit-context,
+    .credits-page .credit-category {
+        grid-column: 2;
+    }
+
+    .credits-page .credit-title {
+        font-size: clamp(16px,4.6vw,21px);
+    }
+
+    .credits-page .credit-category {
+        text-align: left;
+    }
+}
+/* JDS 2027 FULL CREDITS END */

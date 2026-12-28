@@ -2830,3 +2830,118 @@ html {
 }
 
 /* === JDS FULLSCREEN SVG ICON END === */
+
+/* JDS 2027 PORTFOLIO FILTER START */
+/* Navigation du Portfolio uniquement — aucune modification des vignettes. */
+.portfolio-page .portfolio-section[hidden] {
+    display: none !important;
+}
+
+.portfolio-page[data-portfolio-filter]:not([data-portfolio-filter="all"]) .portfolio-section {
+    padding-top: 0;
+}
+
+.portfolio-page .portfolio-category-link:focus-visible {
+    outline: 1px solid #fff;
+    outline-offset: 4px;
+}
+
+@media (max-width: 768px) {
+    .portfolio-page .portfolio-categories {
+        gap: clamp(10px, 3.6vw, 22px);
+    }
+
+    .portfolio-page .portfolio-category-link {
+        font-size: clamp(10px, 2.8vw, 12px);
+        letter-spacing: 0.09em;
+    }
+}
+/* JDS 2027 PORTFOLIO FILTER END */
+
+/* JDS 2027 PROJECT CREDITS START */
+/* Mise en page éditoriale ; identité et galerie inchangées. */
+.project-page .project-details {
+    max-width: 1280px;
+    margin-inline: auto;
+}
+
+.project-page .project-details-title,
+.project-page .project-crew-title {
+    margin-bottom: 14px;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    color: rgba(255,255,255,0.72);
+}
+
+.project-page .project-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 0 42px;
+}
+
+.project-page .project-details-column {
+    min-width: 0;
+}
+
+.project-page .project-details-column:only-child {
+    grid-column: 1 / -1;
+}
+
+.project-page .project-crew {
+    margin-top: 36px;
+}
+
+.project-page .project-crew-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+}
+
+.project-page .project-detail-item {
+    display: grid;
+    grid-template-columns: minmax(0, 0.75fr) minmax(0, 1.25fr);
+    align-items: baseline;
+    gap: 14px;
+    padding: 11px 0;
+    border-top: 1px solid rgba(255,255,255,0.14);
+    min-width: 0;
+}
+
+.project-page .project-detail-label {
+    margin: 0;
+    color: rgba(255,255,255,0.65);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.4;
+    text-transform: none;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+}
+
+.project-page .project-detail-value {
+    margin: 0;
+    font-size: clamp(13px, 1.05vw, 15px);
+    color: rgba(255,255,255,0.94);
+    line-height: 1.4;
+    letter-spacing: 0;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .project-page .project-details-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .project-page .project-crew {
+        margin-top: 30px;
+    }
+
+    .project-page .project-detail-item {
+        gap: 10px;
+        padding: 10px 0;
+    }
+}
+/* JDS 2027 PROJECT CREDITS END */
