@@ -734,66 +734,65 @@ const projects = [
        COMMERCIALS
        ========================= */
 
-    // === JDS UNPUBLISHED late-checkout START ===
-// {
-//         slug: "late-checkout",
-//         client: "BELLEROSE",
-//         director: "Misha VAN DER WERF",
-//         title: "\"LATE CHECKOUT\"",
-//         category: "commercials",
-//         image: "images/latecheckout-poster.jpg",
-//         url: "projects/commercials/late-checkout.html",
-//
-//         gallery: [
-//             {
-//                 type: "vimeo",
-//                 id: "",
-//                 poster: "images/latecheckout-poster.jpg"
-//             },
-//             { type: "image", src: "images/latecheckout/latecheckout_01.jpg", alt: "LATE CHECKOUT — Still 01" },
-//             { type: "image", src: "images/latecheckout/latecheckout_02.jpg", alt: "LATE CHECKOUT — Still 02" },
-//             { type: "image", src: "images/latecheckout/latecheckout_03.jpg", alt: "LATE CHECKOUT — Still 03" },
-//             { type: "image", src: "images/latecheckout/latecheckout_04.jpg", alt: "LATE CHECKOUT — Still 04" },
-//             { type: "image", src: "images/latecheckout/latecheckout_05.jpg", alt: "LATE CHECKOUT — Still 05" },
-//             { type: "image", src: "images/latecheckout/latecheckout_06.jpg", alt: "LATE CHECKOUT — Still 06" },
-//             { type: "image", src: "images/latecheckout/latecheckout_07.jpg", alt: "LATE CHECKOUT — Still 07" },
-//             { type: "image", src: "images/latecheckout/latecheckout_08.jpg", alt: "LATE CHECKOUT — Still 08" },
-//             { type: "image", src: "images/latecheckout/latecheckout_09.jpg", alt: "LATE CHECKOUT — Still 09" },
-//             { type: "image", src: "images/latecheckout/latecheckout_10.jpg", alt: "LATE CHECKOUT — Still 10" },
-//             { type: "image", src: "images/latecheckout/latecheckout_11.jpg", alt: "LATE CHECKOUT — Still 11" },
-//             { type: "image", src: "images/latecheckout/latecheckout_12.jpg", alt: "LATE CHECKOUT — Still 12" },
-//             { type: "image", src: "images/latecheckout/latecheckout_13.jpg", alt: "LATE CHECKOUT — Still 13" },
-//             { type: "image", src: "images/latecheckout/latecheckout_14.jpg", alt: "LATE CHECKOUT — Still 14" },
-//             { type: "image", src: "images/latecheckout/latecheckout_15.jpg", alt: "LATE CHECKOUT — Still 15" },
-//             { type: "image", src: "images/latecheckout/latecheckout_16.jpg", alt: "LATE CHECKOUT — Still 16" },
-//             { type: "image", src: "images/latecheckout/latecheckout_17.jpg", alt: "LATE CHECKOUT — Still 17" },
-//             { type: "image", src: "images/latecheckout/latecheckout_18.jpg", alt: "LATE CHECKOUT — Still 18" },
-//             { type: "image", src: "images/latecheckout/latecheckout_19.jpg", alt: "LATE CHECKOUT — Still 19" },
-//             { type: "image", src: "images/latecheckout/latecheckout_20.jpg", alt: "LATE CHECKOUT — Still 20" },
-//             { type: "image", src: "images/latecheckout/latecheckout_21.jpg", alt: "LATE CHECKOUT — Still 21" },
-//             { type: "image", src: "images/latecheckout/latecheckout_22.jpg", alt: "LATE CHECKOUT — Still 22" },
-//             { type: "image", src: "images/latecheckout/latecheckout_23.jpg", alt: "LATE CHECKOUT — Still 23" },
-//             { type: "image", src: "images/latecheckout/latecheckout_24.jpg", alt: "LATE CHECKOUT — Still 24" },
-//             { type: "image", src: "images/latecheckout/latecheckout_25.jpg", alt: "LATE CHECKOUT — Still 25" },
-//             { type: "image", src: "images/latecheckout/latecheckout_26.jpg", alt: "LATE CHECKOUT — Still 26" },
-//         ],
-//
-//         details: [
-//             { label: "Title", value: "LATE CHECKOUT" },
-//             { label: "Client", value: "BELLEROSE" },
-//             { label: "Year", value: "2026" },
-//             { label: "Production", value: "Hemera" },
-//             { label: "Camera", value: "Sony Venice" },
-//             { label: "Lenses", value: "Zeiss Variable Prime 1 16-30mm T2.2" },
-//             { label: "Format", value: "4:3" }
-//         ],
-//
-//         crew: [
-//             { label: "Director", value: "Misha VAN DER WERF" },
-//             { label: "Gaffer", value: "Antoine DE PERETTI" },
-//         ]
-//     },
-// === JDS UNPUBLISHED late-checkout END ===
+    {
+        slug: "extended-stay",
+        client: "BELLEROSE",
+        director: "Misha VAN DER WERF",
+        title: "\"EXTENDED STAY\"",
+        category: "commercials",
+        image: "images/latecheckout-poster.jpg",
+        url: "projects/commercials/extended-stay.html",
+
+        gallery: [
+            {
+                type: "vimeo",
+                id: "1258403252",
+                hash: "76972f5c01",
+                poster: "images/latecheckout-poster.jpg"
+            },
+            { type: "image", src: "images/latecheckout/latecheckout_01.jpg", alt: "EXTENDED STAY — Still 01" },
+            { type: "image", src: "images/latecheckout/latecheckout_02.jpg", alt: "EXTENDED STAY — Still 02" },
+            { type: "image", src: "images/latecheckout/latecheckout_03.jpg", alt: "EXTENDED STAY — Still 03" },
+            { type: "image", src: "images/latecheckout/latecheckout_04.jpg", alt: "EXTENDED STAY — Still 04" },
+            { type: "image", src: "images/latecheckout/latecheckout_05.jpg", alt: "EXTENDED STAY — Still 05" },
+            { type: "image", src: "images/latecheckout/latecheckout_06.jpg", alt: "EXTENDED STAY — Still 06" },
+            { type: "image", src: "images/latecheckout/latecheckout_07.jpg", alt: "EXTENDED STAY — Still 07" },
+            { type: "image", src: "images/latecheckout/latecheckout_08.jpg", alt: "EXTENDED STAY — Still 08" },
+            { type: "image", src: "images/latecheckout/latecheckout_09.jpg", alt: "EXTENDED STAY — Still 09" },
+            { type: "image", src: "images/latecheckout/latecheckout_10.jpg", alt: "EXTENDED STAY — Still 10" },
+            { type: "image", src: "images/latecheckout/latecheckout_11.jpg", alt: "EXTENDED STAY — Still 11" },
+            { type: "image", src: "images/latecheckout/latecheckout_12.jpg", alt: "EXTENDED STAY — Still 12" },
+            { type: "image", src: "images/latecheckout/latecheckout_13.jpg", alt: "EXTENDED STAY — Still 13" },
+            { type: "image", src: "images/latecheckout/latecheckout_14.jpg", alt: "EXTENDED STAY — Still 14" },
+            { type: "image", src: "images/latecheckout/latecheckout_15.jpg", alt: "EXTENDED STAY — Still 15" },
+            { type: "image", src: "images/latecheckout/latecheckout_16.jpg", alt: "EXTENDED STAY — Still 16" },
+            { type: "image", src: "images/latecheckout/latecheckout_17.jpg", alt: "EXTENDED STAY — Still 17" },
+            { type: "image", src: "images/latecheckout/latecheckout_18.jpg", alt: "EXTENDED STAY — Still 18" },
+            { type: "image", src: "images/latecheckout/latecheckout_19.jpg", alt: "EXTENDED STAY — Still 19" },
+            { type: "image", src: "images/latecheckout/latecheckout_20.jpg", alt: "EXTENDED STAY — Still 20" },
+            { type: "image", src: "images/latecheckout/latecheckout_21.jpg", alt: "EXTENDED STAY — Still 21" },
+            { type: "image", src: "images/latecheckout/latecheckout_22.jpg", alt: "EXTENDED STAY — Still 22" },
+            { type: "image", src: "images/latecheckout/latecheckout_23.jpg", alt: "EXTENDED STAY — Still 23" },
+            { type: "image", src: "images/latecheckout/latecheckout_24.jpg", alt: "EXTENDED STAY — Still 24" },
+            { type: "image", src: "images/latecheckout/latecheckout_25.jpg", alt: "EXTENDED STAY — Still 25" },
+            { type: "image", src: "images/latecheckout/latecheckout_26.jpg", alt: "EXTENDED STAY — Still 26" },
+        ],
+
+        details: [
+            { label: "Title", value: "EXTENDED STAY" },
+            { label: "Client", value: "BELLEROSE" },
+            { label: "Year", value: "2026" },
+            { label: "Production", value: "Hemera" },
+            { label: "Camera", value: "Sony Venice" },
+            { label: "Lenses", value: "Zeiss Variable Prime 1 16-30mm T2.2" },
+            { label: "Format", value: "4:3" }
+        ],
+
+        crew: [
+            { label: "Director", value: "Misha VAN DER WERF" },
+            { label: "Gaffer", value: "Antoine DE PERETTI" },
+        ]
+    },
 
     {
         slug: "hot-spring",
