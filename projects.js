@@ -2955,97 +2955,97 @@ const RESPONSIVE_IMAGE_MAP = {
     "images/antichambre_a_louer/antichambre_a_louer_08.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_08.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_08.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_09.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_09.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_09.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_13.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_13.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_13.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_07.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_07.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_07.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_06.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_06.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_06.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_12.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_12.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_12.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_04.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_04.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_04.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_10.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_10.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_10.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_11.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_11.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_11.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_05.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_05.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_05.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_01.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_01.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_01.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_15.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_15.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_15.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_14.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_14.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_14.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_16.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_16.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_16.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_02.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_02.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_02.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/antichambre_a_louer/antichambre_a_louer_03.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_03.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_03.jpg",
-        "masterWidth": 1920,
+        "masterWidth": 2560,
         "smallWidth": 1280
     },
     "images/csd-poster.PNG": {
