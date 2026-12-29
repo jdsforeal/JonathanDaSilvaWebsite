@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /JonathanDaSilvaWebsite/projects/_templates/
 
 Sitemap: https://jonathandasilva.tv/sitemap.xml

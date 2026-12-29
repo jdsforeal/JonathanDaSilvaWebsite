@@ -126,9 +126,9 @@ const HOMEPAGE_RESPONSIVE_IMAGE_MAP = {
     },
     "images/homepage-slides/homepage-02.jpg": {
         "master": "images/homepage-slides/homepage-02.jpg",
-        "small": "images-small/homepage-slides/homepage-02.jpg",
-        "masterWidth": 2554,
-        "smallWidth": 1600
+        "small": "images/homepage-slides/homepage-02.jpg",
+        "masterWidth": 1920,
+        "smallWidth": 1920
     },
     "images/homepage-slides/homepage-03.png": {
         "master": "images/homepage-slides/homepage-03.jpg",
@@ -289,7 +289,7 @@ function getHomepageResponsiveImageInfo(path) {
         };
     }
 
-    return (
+    const info = (
         HOMEPAGE_RESPONSIVE_IMAGE_MAP[path] ||
         Object.values(HOMEPAGE_RESPONSIVE_IMAGE_MAP).find(
             (entry) => entry.master === path
@@ -300,6 +300,9 @@ function getHomepageResponsiveImageInfo(path) {
             smallWidth: 0
         }
     );
+
+    // JDS CACHE 2027
+    return typeof jdsVersionedImageInfo === "function" ? jdsVersionedImageInfo(info) : info;
 
 }
 

@@ -2923,9 +2923,9 @@ const RESPONSIVE_IMAGE_MAP = {
     },
     "images/homepage-slides/homepage-02.jpg": {
         "master": "images/homepage-slides/homepage-02.jpg",
-        "small": "images-small/homepage-slides/homepage-02.jpg",
-        "masterWidth": 2554,
-        "smallWidth": 1600
+        "small": "images/homepage-slides/homepage-02.jpg",
+        "masterWidth": 1920,
+        "smallWidth": 1920
     },
     "images/homepage-slides/homepage-16.jpg": {
         "master": "images/homepage-slides/homepage-16.jpg",
@@ -3232,6 +3232,642 @@ const RESPONSIVE_IMAGE_MAP = {
         "small": "images-small/homepage-about.jpg",
         "masterWidth": 3200,
         "smallWidth": 1600
+    },
+    "images/a-racines-egales-poster.jpg": {
+        "master": "images/a-racines-egales-poster.jpg",
+        "small": "images-small/a-racines-egales-poster.jpg",
+        "masterWidth": 1600,
+        "smallWidth": 960
+    },
+    "images/hotspring-poster.jpg": {
+        "master": "images/hotspring-poster.jpg",
+        "small": "images-small/hotspring-poster.jpg",
+        "masterWidth": 1600,
+        "smallWidth": 960
+    },
+    "images/hot-spring/hotspring_43.jpg": {
+        "master": "images/hot-spring/hotspring_43.jpg",
+        "small": "images-small/hot-spring/hotspring_43.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_57.jpg": {
+        "master": "images/hot-spring/hotspring_57.jpg",
+        "small": "images-small/hot-spring/hotspring_57.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_56.jpg": {
+        "master": "images/hot-spring/hotspring_56.jpg",
+        "small": "images-small/hot-spring/hotspring_56.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_42.jpg": {
+        "master": "images/hot-spring/hotspring_42.jpg",
+        "small": "images-small/hot-spring/hotspring_42.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_54.jpg": {
+        "master": "images/hot-spring/hotspring_54.jpg",
+        "small": "images-small/hot-spring/hotspring_54.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_40.jpg": {
+        "master": "images/hot-spring/hotspring_40.jpg",
+        "small": "images-small/hot-spring/hotspring_40.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_41.jpg": {
+        "master": "images/hot-spring/hotspring_41.jpg",
+        "small": "images-small/hot-spring/hotspring_41.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_55.jpg": {
+        "master": "images/hot-spring/hotspring_55.jpg",
+        "small": "images-small/hot-spring/hotspring_55.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_51.jpg": {
+        "master": "images/hot-spring/hotspring_51.jpg",
+        "small": "images-small/hot-spring/hotspring_51.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_45.jpg": {
+        "master": "images/hot-spring/hotspring_45.jpg",
+        "small": "images-small/hot-spring/hotspring_45.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_44.jpg": {
+        "master": "images/hot-spring/hotspring_44.jpg",
+        "small": "images-small/hot-spring/hotspring_44.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_50.jpg": {
+        "master": "images/hot-spring/hotspring_50.jpg",
+        "small": "images-small/hot-spring/hotspring_50.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_46.jpg": {
+        "master": "images/hot-spring/hotspring_46.jpg",
+        "small": "images-small/hot-spring/hotspring_46.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_52.jpg": {
+        "master": "images/hot-spring/hotspring_52.jpg",
+        "small": "images-small/hot-spring/hotspring_52.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_53.jpg": {
+        "master": "images/hot-spring/hotspring_53.jpg",
+        "small": "images-small/hot-spring/hotspring_53.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_47.jpg": {
+        "master": "images/hot-spring/hotspring_47.jpg",
+        "small": "images-small/hot-spring/hotspring_47.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_20.jpg": {
+        "master": "images/hot-spring/hotspring_20.jpg",
+        "small": "images-small/hot-spring/hotspring_20.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_34.jpg": {
+        "master": "images/hot-spring/hotspring_34.jpg",
+        "small": "images-small/hot-spring/hotspring_34.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_08.jpg": {
+        "master": "images/hot-spring/hotspring_08.jpg",
+        "small": "images-small/hot-spring/hotspring_08.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_09.jpg": {
+        "master": "images/hot-spring/hotspring_09.jpg",
+        "small": "images-small/hot-spring/hotspring_09.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_35.jpg": {
+        "master": "images/hot-spring/hotspring_35.jpg",
+        "small": "images-small/hot-spring/hotspring_35.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_21.jpg": {
+        "master": "images/hot-spring/hotspring_21.jpg",
+        "small": "images-small/hot-spring/hotspring_21.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_37.jpg": {
+        "master": "images/hot-spring/hotspring_37.jpg",
+        "small": "images-small/hot-spring/hotspring_37.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_23.jpg": {
+        "master": "images/hot-spring/hotspring_23.jpg",
+        "small": "images-small/hot-spring/hotspring_23.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_22.jpg": {
+        "master": "images/hot-spring/hotspring_22.jpg",
+        "small": "images-small/hot-spring/hotspring_22.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_36.jpg": {
+        "master": "images/hot-spring/hotspring_36.jpg",
+        "small": "images-small/hot-spring/hotspring_36.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_32.jpg": {
+        "master": "images/hot-spring/hotspring_32.jpg",
+        "small": "images-small/hot-spring/hotspring_32.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_26.jpg": {
+        "master": "images/hot-spring/hotspring_26.jpg",
+        "small": "images-small/hot-spring/hotspring_26.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_27.jpg": {
+        "master": "images/hot-spring/hotspring_27.jpg",
+        "small": "images-small/hot-spring/hotspring_27.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_33.jpg": {
+        "master": "images/hot-spring/hotspring_33.jpg",
+        "small": "images-small/hot-spring/hotspring_33.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_19.jpg": {
+        "master": "images/hot-spring/hotspring_19.jpg",
+        "small": "images-small/hot-spring/hotspring_19.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_25.jpg": {
+        "master": "images/hot-spring/hotspring_25.jpg",
+        "small": "images-small/hot-spring/hotspring_25.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_31.jpg": {
+        "master": "images/hot-spring/hotspring_31.jpg",
+        "small": "images-small/hot-spring/hotspring_31.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_30.jpg": {
+        "master": "images/hot-spring/hotspring_30.jpg",
+        "small": "images-small/hot-spring/hotspring_30.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_24.jpg": {
+        "master": "images/hot-spring/hotspring_24.jpg",
+        "small": "images-small/hot-spring/hotspring_24.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_18.jpg": {
+        "master": "images/hot-spring/hotspring_18.jpg",
+        "small": "images-small/hot-spring/hotspring_18.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_01.jpg": {
+        "master": "images/hot-spring/hotspring_01.jpg",
+        "small": "images-small/hot-spring/hotspring_01.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_15.jpg": {
+        "master": "images/hot-spring/hotspring_15.jpg",
+        "small": "images-small/hot-spring/hotspring_15.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_29.jpg": {
+        "master": "images/hot-spring/hotspring_29.jpg",
+        "small": "images-small/hot-spring/hotspring_29.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_28.jpg": {
+        "master": "images/hot-spring/hotspring_28.jpg",
+        "small": "images-small/hot-spring/hotspring_28.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_14.jpg": {
+        "master": "images/hot-spring/hotspring_14.jpg",
+        "small": "images-small/hot-spring/hotspring_14.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_16.jpg": {
+        "master": "images/hot-spring/hotspring_16.jpg",
+        "small": "images-small/hot-spring/hotspring_16.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_02.jpg": {
+        "master": "images/hot-spring/hotspring_02.jpg",
+        "small": "images-small/hot-spring/hotspring_02.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_03.jpg": {
+        "master": "images/hot-spring/hotspring_03.jpg",
+        "small": "images-small/hot-spring/hotspring_03.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_17.jpg": {
+        "master": "images/hot-spring/hotspring_17.jpg",
+        "small": "images-small/hot-spring/hotspring_17.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_13.jpg": {
+        "master": "images/hot-spring/hotspring_13.jpg",
+        "small": "images-small/hot-spring/hotspring_13.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_07.jpg": {
+        "master": "images/hot-spring/hotspring_07.jpg",
+        "small": "images-small/hot-spring/hotspring_07.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_06.jpg": {
+        "master": "images/hot-spring/hotspring_06.jpg",
+        "small": "images-small/hot-spring/hotspring_06.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_12.jpg": {
+        "master": "images/hot-spring/hotspring_12.jpg",
+        "small": "images-small/hot-spring/hotspring_12.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_38.jpg": {
+        "master": "images/hot-spring/hotspring_38.jpg",
+        "small": "images-small/hot-spring/hotspring_38.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_04.jpg": {
+        "master": "images/hot-spring/hotspring_04.jpg",
+        "small": "images-small/hot-spring/hotspring_04.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_10.jpg": {
+        "master": "images/hot-spring/hotspring_10.jpg",
+        "small": "images-small/hot-spring/hotspring_10.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_11.jpg": {
+        "master": "images/hot-spring/hotspring_11.jpg",
+        "small": "images-small/hot-spring/hotspring_11.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_05.jpg": {
+        "master": "images/hot-spring/hotspring_05.jpg",
+        "small": "images-small/hot-spring/hotspring_05.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_39.jpg": {
+        "master": "images/hot-spring/hotspring_39.jpg",
+        "small": "images-small/hot-spring/hotspring_39.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_62.jpg": {
+        "master": "images/hot-spring/hotspring_62.jpg",
+        "small": "images-small/hot-spring/hotspring_62.jpg",
+        "masterWidth": 1762,
+        "smallWidth": 1024
+    },
+    "images/hot-spring/hotspring_63.jpg": {
+        "master": "images/hot-spring/hotspring_63.jpg",
+        "small": "images-small/hot-spring/hotspring_63.jpg",
+        "masterWidth": 1762,
+        "smallWidth": 1024
+    },
+    "images/hot-spring/hotspring_61.jpg": {
+        "master": "images/hot-spring/hotspring_61.jpg",
+        "small": "images-small/hot-spring/hotspring_61.jpg",
+        "masterWidth": 2047,
+        "smallWidth": 1024
+    },
+    "images/hot-spring/hotspring_49.jpg": {
+        "master": "images/hot-spring/hotspring_49.jpg",
+        "small": "images-small/hot-spring/hotspring_49.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_48.jpg": {
+        "master": "images/hot-spring/hotspring_48.jpg",
+        "small": "images-small/hot-spring/hotspring_48.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/hot-spring/hotspring_60.jpg": {
+        "master": "images/hot-spring/hotspring_60.jpg",
+        "small": "images-small/hot-spring/hotspring_60.jpg",
+        "masterWidth": 2003,
+        "smallWidth": 1024
+    },
+    "images/hot-spring/hotspring_58.jpg": {
+        "master": "images/hot-spring/hotspring_58.jpg",
+        "small": "images-small/hot-spring/hotspring_58.jpg",
+        "masterWidth": 1762,
+        "smallWidth": 1024
+    },
+    "images/hot-spring/hotspring_59.jpg": {
+        "master": "images/hot-spring/hotspring_59.jpg",
+        "small": "images-small/hot-spring/hotspring_59.jpg",
+        "masterWidth": 2047,
+        "smallWidth": 1024
+    },
+    "images/csd/csd_24.jpg": {
+        "master": "images/csd/csd_24.jpg",
+        "small": "images-small/csd/csd_24.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_18.jpg": {
+        "master": "images/csd/csd_18.jpg",
+        "small": "images-small/csd/csd_18.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_19.jpg": {
+        "master": "images/csd/csd_19.jpg",
+        "small": "images-small/csd/csd_19.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_25.jpg": {
+        "master": "images/csd/csd_25.jpg",
+        "small": "images-small/csd/csd_25.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_26.jpg": {
+        "master": "images/csd/csd_26.jpg",
+        "small": "images-small/csd/csd_26.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_22.jpg": {
+        "master": "images/csd/csd_22.jpg",
+        "small": "images-small/csd/csd_22.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_23.jpg": {
+        "master": "images/csd/csd_23.jpg",
+        "small": "images-small/csd/csd_23.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_09.jpg": {
+        "master": "images/csd/csd_09.jpg",
+        "small": "images-small/csd/csd_09.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_21.jpg": {
+        "master": "images/csd/csd_21.jpg",
+        "small": "images-small/csd/csd_21.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_20.jpg": {
+        "master": "images/csd/csd_20.jpg",
+        "small": "images-small/csd/csd_20.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_08.jpg": {
+        "master": "images/csd/csd_08.jpg",
+        "small": "images-small/csd/csd_08.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_11.jpg": {
+        "master": "images/csd/csd_11.jpg",
+        "small": "images-small/csd/csd_11.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_05.jpg": {
+        "master": "images/csd/csd_05.jpg",
+        "small": "images-small/csd/csd_05.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_04.jpg": {
+        "master": "images/csd/csd_04.jpg",
+        "small": "images-small/csd/csd_04.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_10.jpg": {
+        "master": "images/csd/csd_10.jpg",
+        "small": "images-small/csd/csd_10.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_06.jpg": {
+        "master": "images/csd/csd_06.jpg",
+        "small": "images-small/csd/csd_06.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_12.jpg": {
+        "master": "images/csd/csd_12.jpg",
+        "small": "images-small/csd/csd_12.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_13.jpg": {
+        "master": "images/csd/csd_13.jpg",
+        "small": "images-small/csd/csd_13.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_07.jpg": {
+        "master": "images/csd/csd_07.jpg",
+        "small": "images-small/csd/csd_07.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_03.jpg": {
+        "master": "images/csd/csd_03.jpg",
+        "small": "images-small/csd/csd_03.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_17.jpg": {
+        "master": "images/csd/csd_17.jpg",
+        "small": "images-small/csd/csd_17.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_16.jpg": {
+        "master": "images/csd/csd_16.jpg",
+        "small": "images-small/csd/csd_16.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_02.jpg": {
+        "master": "images/csd/csd_02.jpg",
+        "small": "images-small/csd/csd_02.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_14.jpg": {
+        "master": "images/csd/csd_14.jpg",
+        "small": "images-small/csd/csd_14.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_01.jpg": {
+        "master": "images/csd/csd_01.jpg",
+        "small": "images-small/csd/csd_01.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd/csd_15.jpg": {
+        "master": "images/csd/csd_15.jpg",
+        "small": "images-small/csd/csd_15.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/csd-poster.jpg": {
+        "master": "images/csd-poster.jpg",
+        "small": "images-small/csd-poster.jpg",
+        "masterWidth": 1600,
+        "smallWidth": 960
+    },
+    "images/a-racines-egales/a-racines-egales_03.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_03.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_03.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_02.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_02.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_02.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_14.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_14.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_14.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_01.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_01.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_01.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_11.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_11.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_11.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_05.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_05.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_05.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_04.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_04.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_04.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_10.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_10.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_10.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_06.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_06.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_06.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_12.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_12.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_12.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_13.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_13.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_13.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_07.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_07.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_07.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_09.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_09.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_09.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
+    },
+    "images/a-racines-egales/a-racines-egales_08.jpg": {
+        "master": "images/a-racines-egales/a-racines-egales_08.jpg",
+        "small": "images-small/a-racines-egales/a-racines-egales_08.jpg",
+        "masterWidth": 2560,
+        "smallWidth": 1280
     }
 };
 
@@ -3247,7 +3883,7 @@ function getResponsiveImageInfo(path) {
         };
     }
 
-    return (
+    const info = (
         RESPONSIVE_IMAGE_MAP[path] || {
             master: path,
             small: path,
@@ -3255,6 +3891,9 @@ function getResponsiveImageInfo(path) {
             smallWidth: 0
         }
     );
+
+    // JDS CACHE 2027
+    return typeof jdsVersionedImageInfo === "function" ? jdsVersionedImageInfo(info) : info;
 
 }
 

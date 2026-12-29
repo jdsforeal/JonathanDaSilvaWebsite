@@ -2925,14 +2925,14 @@ html {
 /* Essai D — identité du header uniquement. Polices locales SIL OFL. */
 @font-face {
     font-family: "JDS Barlow Condensed";
-    src: url("fonts/jds-identity-2027/BarlowCondensed-Bold.woff") format("woff");
+    src: url("fonts/jds-identity-2027/BarlowCondensed-Bold.woff?v=9890405bcd266619") format("woff");
     font-style: normal;
     font-weight: 700;
     font-display: swap;
 }
 @font-face {
     font-family: "JDS Inter";
-    src: url("fonts/jds-identity-2027/Inter-Regular.woff") format("woff");
+    src: url("fonts/jds-identity-2027/Inter-Regular.woff?v=74d628b2db6befac") format("woff");
     font-style: normal;
     font-weight: 400;
     font-display: swap;
