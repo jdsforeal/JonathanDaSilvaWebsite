@@ -271,3 +271,18 @@ and
         font-size: 9px;
     }
 }
+
+/* JDS 2027 SHOWREEL FULLSCREEN START */
+.showreel-page .showreel-frame {
+    position: relative;
+}
+
+.showreel-page .showreel-frame .project-video-fullscreen[hidden] {
+    display: none !important;
+}
+
+.showreel-page .showreel-frame .project-video-fullscreen:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 3px;
+}
+/* JDS 2027 SHOWREEL FULLSCREEN END */
