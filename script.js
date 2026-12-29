@@ -4,7 +4,7 @@
 
 const slides = [
     {
-        src: "images/homepage-slides/homepage-01.png",
+        src: "images/homepage-slides/homepage-01.jpg",
         position: "center center"
     },
     {
@@ -12,11 +12,11 @@ const slides = [
         position: "center center"
     },
     {
-        src: "images/homepage-slides/homepage-03.png",
+        src: "images/homepage-slides/homepage-03.jpg",
         position: "center center"
     },
     {
-        src: "images/homepage-slides/homepage-04.png",
+        src: "images/homepage-slides/homepage-04.jpg",
         position: "center center"
     },
     {
@@ -44,7 +44,7 @@ const slides = [
         position: "center center"
     },
     {
-        src: "images/homepage-slides/homepage-11.png",
+        src: "images/homepage-slides/homepage-11.jpg",
         position: "center center"
     },
     {
@@ -52,11 +52,11 @@ const slides = [
         position: "center center"
     },
     {
-        src: "images/homepage-slides/homepage-13.png",
+        src: "images/homepage-slides/homepage-13.jpg",
         position: "center center"
     },
     {
-        src: "images/homepage-slides/homepage-14.png",
+        src: "images/homepage-slides/homepage-14.jpg",
         position: "center center"
     },
     {
@@ -68,7 +68,7 @@ const slides = [
         position: "center center"
     },
     {
-        src: "images/homepage-slides/homepage-17.png",
+        src: "images/homepage-slides/homepage-17.jpg",
         position: "center center"
     },
     {
@@ -76,15 +76,15 @@ const slides = [
         position: "center center"
     },
     {
-        src: "images/homepage-slides/homepage-19.png",
+        src: "images/homepage-slides/homepage-19.jpg",
         position: "center center"
     },
     {
-        src: "images/homepage-slides/homepage-20.png",
+        src: "images/homepage-slides/homepage-20.jpg",
         position: "center center"
     },
     {
-        src: "images/homepage-slides/homepage-21.png",
+        src: "images/homepage-slides/homepage-21.jpg",
         position: "center center"
     },
 ];
@@ -253,6 +253,31 @@ const HOMEPAGE_RESPONSIVE_IMAGE_MAP = {
 };
 
 
+/* JDS HOMEPAGE PORTRAIT 2027
+   En portrait, object-fit: cover agrandit la hauteur de l'image.
+   On utilise le master des slides au lieu du JPEG responsive réduit.
+   mobileSrc et mobilePosition sont facultatifs dans const slides. */
+const homepagePortrait = window.matchMedia(
+    "(orientation: portrait) and (max-width: 900px)"
+);
+
+function resolveHomepageSlide(slide) {
+    return {
+        src: homepagePortrait.matches && slide.mobileSrc
+            ? slide.mobileSrc
+            : slide.src,
+        position: (homepagePortrait.matches && slide.mobilePosition)
+            || slide.position
+            || "center center"
+    };
+}
+
+function homepagePreloadKey(src) {
+    return src && src.startsWith("images/homepage-slides/")
+        ? src + (homepagePortrait.matches ? "|portrait" : "|standard")
+        : src;
+}
+
 function getHomepageResponsiveImageInfo(path) {
 
     if (!path) {
@@ -265,7 +290,10 @@ function getHomepageResponsiveImageInfo(path) {
     }
 
     return (
-        HOMEPAGE_RESPONSIVE_IMAGE_MAP[path] || {
+        HOMEPAGE_RESPONSIVE_IMAGE_MAP[path] ||
+        Object.values(HOMEPAGE_RESPONSIVE_IMAGE_MAP).find(
+            (entry) => entry.master === path
+        ) || {
             master: path,
             small: path,
             masterWidth: 0,
@@ -294,7 +322,13 @@ function applyHomepageResponsiveImage(
     imageElement.sizes =
         "100vw";
 
+    const portraitMaster =
+        homepagePortrait.matches &&
+        logicalPath &&
+        logicalPath.startsWith("images/homepage-slides/");
+
     if (
+        !portraitMaster &&
         info.small &&
         info.master &&
         info.smallWidth > 0 &&
@@ -421,12 +455,12 @@ function preloadImage(
 
     if (
         !src ||
-        preloadedImageSources.has(src)
+        preloadedImageSources.has(homepagePreloadKey(src))
     ) {
         return;
     }
 
-    preloadedImageSources.add(src);
+    preloadedImageSources.add(homepagePreloadKey(src));
 
     const image =
         new Image();
@@ -453,7 +487,7 @@ function preloadUpcomingSlides(
 
     for (
         let offset = 1;
-        offset <= SLIDES_PRELOAD_AHEAD;
+        offset <= (homepagePortrait.matches ? 1 : SLIDES_PRELOAD_AHEAD);
         offset++
     ) {
 
@@ -465,7 +499,7 @@ function preloadUpcomingSlides(
             slides.length;
 
         preloadImage(
-            slides[index].src
+            resolveHomepageSlide(slides[index]).src
         );
 
     }
@@ -571,7 +605,7 @@ function crossfadeTo(src, position = "center center") {
 
 function showSlide(index) {
 
-    const slide = slides[index];
+    const slide = resolveHomepageSlide(slides[index]);
 
     crossfadeTo(
         slide.src,
@@ -1185,7 +1219,7 @@ function initializeSlideshow() {
     }
 
     const firstSlide =
-        slides[0];
+        resolveHomepageSlide(slides[0]);
 
     currentSlide = 0;
 
@@ -1222,7 +1256,7 @@ function initializeSlideshow() {
     */
 
     preloadedImageSources.add(
-        firstSlide.src
+        homepagePreloadKey(firstSlide.src)
     );
 
     preloadUpcomingSlides(
@@ -1239,3 +1273,17 @@ function initializeSlideshow() {
    ========================= */
 
 initializeSlideshow();
+
+function refreshHomepageOrientation() {
+    if (!slides.length || !imageA || !imageB || isNavPreviewActive) {
+        return;
+    }
+    showSlide(currentSlide);
+    preloadUpcomingSlides(currentSlide);
+}
+
+if (homepagePortrait.addEventListener) {
+    homepagePortrait.addEventListener("change", refreshHomepageOrientation);
+} else if (homepagePortrait.addListener) {
+    homepagePortrait.addListener(refreshHomepageOrientation);
+}
