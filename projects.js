@@ -775,7 +775,6 @@ const projects = [
             { type: "image", src: "images/latecheckout/latecheckout_23.jpg", alt: "EXTENDED STAY — Still 23" },
             { type: "image", src: "images/latecheckout/latecheckout_24.jpg", alt: "EXTENDED STAY — Still 24" },
             { type: "image", src: "images/latecheckout/latecheckout_25.jpg", alt: "EXTENDED STAY — Still 25" },
-            { type: "image", src: "images/latecheckout/latecheckout_26.jpg", alt: "EXTENDED STAY — Still 26" },
         ],
 
         details: [
@@ -1563,25 +1562,25 @@ const RESPONSIVE_IMAGE_MAP = {
     "images/latecheckout/latecheckout_07.jpg": {
         "master": "images/latecheckout/latecheckout_07.jpg",
         "small": "images-small/latecheckout/latecheckout_07.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_13.jpg": {
         "master": "images/latecheckout/latecheckout_13.jpg",
         "small": "images-small/latecheckout/latecheckout_13.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_12.jpg": {
         "master": "images/latecheckout/latecheckout_12.jpg",
         "small": "images-small/latecheckout/latecheckout_12.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_06.jpg": {
         "master": "images/latecheckout/latecheckout_06.jpg",
         "small": "images-small/latecheckout/latecheckout_06.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_10.jpg": {
@@ -1593,67 +1592,61 @@ const RESPONSIVE_IMAGE_MAP = {
     "images/latecheckout/latecheckout_04.jpg": {
         "master": "images/latecheckout/latecheckout_04.jpg",
         "small": "images-small/latecheckout/latecheckout_04.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_05.jpg": {
         "master": "images/latecheckout/latecheckout_05.jpg",
         "small": "images-small/latecheckout/latecheckout_05.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_11.jpg": {
         "master": "images/latecheckout/latecheckout_11.jpg",
         "small": "images-small/latecheckout/latecheckout_11.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_15.jpg": {
         "master": "images/latecheckout/latecheckout_15.jpg",
         "small": "images-small/latecheckout/latecheckout_15.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_01.jpg": {
         "master": "images/latecheckout/latecheckout_01.jpg",
         "small": "images-small/latecheckout/latecheckout_01.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_14.jpg": {
         "master": "images/latecheckout/latecheckout_14.jpg",
         "small": "images-small/latecheckout/latecheckout_14.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_02.jpg": {
         "master": "images/latecheckout/latecheckout_02.jpg",
         "small": "images-small/latecheckout/latecheckout_02.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_16.jpg": {
         "master": "images/latecheckout/latecheckout_16.jpg",
         "small": "images-small/latecheckout/latecheckout_16.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_17.jpg": {
         "master": "images/latecheckout/latecheckout_17.jpg",
         "small": "images-small/latecheckout/latecheckout_17.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_03.jpg": {
         "master": "images/latecheckout/latecheckout_03.jpg",
         "small": "images-small/latecheckout/latecheckout_03.jpg",
-        "masterWidth": 2560,
-        "smallWidth": 1280
-    },
-    "images/latecheckout/latecheckout_26.jpg": {
-        "master": "images/latecheckout/latecheckout_26.jpg",
-        "small": "images-small/latecheckout/latecheckout_26.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_25.jpg": {
@@ -1671,31 +1664,31 @@ const RESPONSIVE_IMAGE_MAP = {
     "images/latecheckout/latecheckout_18.jpg": {
         "master": "images/latecheckout/latecheckout_18.jpg",
         "small": "images-small/latecheckout/latecheckout_18.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_24.jpg": {
         "master": "images/latecheckout/latecheckout_24.jpg",
         "small": "images-small/latecheckout/latecheckout_24.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_08.jpg": {
         "master": "images/latecheckout/latecheckout_08.jpg",
         "small": "images-small/latecheckout/latecheckout_08.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_20.jpg": {
         "master": "images/latecheckout/latecheckout_20.jpg",
         "small": "images-small/latecheckout/latecheckout_20.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_21.jpg": {
         "master": "images/latecheckout/latecheckout_21.jpg",
         "small": "images-small/latecheckout/latecheckout_21.jpg",
-        "masterWidth": 2560,
+        "masterWidth": 1920,
         "smallWidth": 1280
     },
     "images/latecheckout/latecheckout_09.jpg": {
