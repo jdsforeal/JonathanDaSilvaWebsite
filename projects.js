@@ -106,7 +106,8 @@ const projects = [
         gallery: [
             {
                 type: "vimeo",
-                id: "",
+                id: "1232303697",
+                hash: "bee3d0b926",
                 poster: "images/antichambre_a_louer-poster.jpg"
             },
             { type: "image", src: "images/antichambre_a_louer/antichambre_a_louer_01.jpg", alt: "ANTICHAMBRE À LOUER — Still 01" },
