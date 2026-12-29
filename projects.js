@@ -123,9 +123,7 @@ const projects = [
             { type: "image", src: "images/antichambre_a_louer/antichambre_a_louer_11.jpg", alt: "ANTICHAMBRE À LOUER — Still 11" },
             { type: "image", src: "images/antichambre_a_louer/antichambre_a_louer_12.jpg", alt: "ANTICHAMBRE À LOUER — Still 12" },
             { type: "image", src: "images/antichambre_a_louer/antichambre_a_louer_13.jpg", alt: "ANTICHAMBRE À LOUER — Still 13" },
-            { type: "image", src: "images/antichambre_a_louer/antichambre_a_louer_14.jpg", alt: "ANTICHAMBRE À LOUER — Still 14" },
-            { type: "image", src: "images/antichambre_a_louer/antichambre_a_louer_15.jpg", alt: "ANTICHAMBRE À LOUER — Still 15" },
-            { type: "image", src: "images/antichambre_a_louer/antichambre_a_louer_16.jpg", alt: "ANTICHAMBRE À LOUER — Still 16" }
+            { type: "image", src: "images/antichambre_a_louer/antichambre_a_louer_14.jpg", alt: "ANTICHAMBRE À LOUER — Still 14" }
         ],
 
         details: [
@@ -3018,21 +3016,9 @@ const RESPONSIVE_IMAGE_MAP = {
         "masterWidth": 2560,
         "smallWidth": 1280
     },
-    "images/antichambre_a_louer/antichambre_a_louer_15.jpg": {
-        "master": "images/antichambre_a_louer/antichambre_a_louer_15.jpg",
-        "small": "images-small/antichambre_a_louer/antichambre_a_louer_15.jpg",
-        "masterWidth": 2560,
-        "smallWidth": 1280
-    },
     "images/antichambre_a_louer/antichambre_a_louer_14.jpg": {
         "master": "images/antichambre_a_louer/antichambre_a_louer_14.jpg",
         "small": "images-small/antichambre_a_louer/antichambre_a_louer_14.jpg",
-        "masterWidth": 2560,
-        "smallWidth": 1280
-    },
-    "images/antichambre_a_louer/antichambre_a_louer_16.jpg": {
-        "master": "images/antichambre_a_louer/antichambre_a_louer_16.jpg",
-        "small": "images-small/antichambre_a_louer/antichambre_a_louer_16.jpg",
         "masterWidth": 2560,
         "smallWidth": 1280
     },
